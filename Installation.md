@@ -1,3 +1,5 @@
+> [Installation video](https://www.youtube.com/watch?v=8CbdkLXA-Z0)
+
 1. Download the latest release from the [releases page](https://github.com/sirhamsteralot/HaE-PluginCore/releases)
 2. Extract Zip to whateverspaceengineersisinstalledin/Bin64/Plugins (create the Plugins folder if it doesnt exist).
 3. Sometimes you will need to allow dlls to run from network locations, to do this rightclick the .dll files -> properties -> and click unblock
